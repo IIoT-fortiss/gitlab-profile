@@ -51,14 +51,7 @@ This group contains several independent projects. Browse the repositories below 
       </a>
       Experimental work and prototypes related to IIoT research.
     </td>
-    <td align="center" width="33%">
-      <a href="https://git.fortiss.org/iiot_external/movek8s">
-        <h3>⚠️ Movek8s</h3>
-      </a>
-      <em>Deprecated.</em> Superseded by <a href="https://codeco-project.eu">CODECO</a>.
-    </td>
-    <td width="33%"></td>
-  </tr>
+    </tr>
 </table>
 
 ---
