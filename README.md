@@ -8,28 +8,58 @@ This group contains several independent projects. Browse the repositories below 
 
 ## Projects
 
-### [ns-3-DetNetWiFi](https://git.fortiss.org/iiot_external/ns-3-detnetwifi)
-An ns-3 simulation framework for **deterministic networking over WiFi**, developed as part of the fortiss DetNetWiFi research initiative. Contains simulation models, configuration scripts, and experiment setups.
-
----
-
-### [NDN-IIoT Demonstrator](https://git.fortiss.org/iiot_external/ndn-iiot-demonstrator)
-A demonstrator for **Named Data Networking (NDN)** applied to IIoT environments. 
-
----
-
-### [TSMatch](https://git.fortiss.org/iiot_external/tsmatch)
-Thing to Service Matchmaking software, based on the WoT semantic abstraction of IoT data sources (Things) and relying on NLP for semantic matchmaking.
-
----
-
-### [CODECO](https://gitlab.eclipse.org/eclipse-research-labs/codeco-project)
-A novel Kubernetes federated orchestration framework. See also [Eclipse KuDECO](https://projects.eclipse.org/projects/technology.kudeco) and become a contributor!
-
----
-
-### [Movek8s](https://git.fortiss.org/iiot_external/movek8s)
-> ⚠️ **Deprecated.** Movek8s has been superseded by [CODECO](https://codeco-project.eu). Please refer to the CODECO project for continued development.
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://git.fortiss.org/iiot_external/ns-3-detnetwifi">
+        <h3>📡 ns-3-DetNetWiFi</h3>
+      </a>
+      ns-3 simulation framework for deterministic networking over Wi-Fi.
+    </td>
+    <td align="center" width="33%">
+      <a href="https://git.fortiss.org/iiot_external/ndn-iiot-demonstrator">
+        <h3>🔗 NDN-IIoT Demonstrator</h3>
+      </a>
+      Named Data Networking applied to IIoT environments.
+    </td>
+    <td align="center" width="33%">
+      <a href="https://git.fortiss.org/iiot_external/tsmatch">
+        <h3>🕐 TSMatch</h3>
+      </a>
+      Thing to Service Matchmaking based on the W3C WoT standards and Natural Language Processing
+    </td>
+  </tr>
+   <tr>
+    <td align="center" width="33%">
+      <a href="https://gitlab.eclipse.org/eclipse-research-labs/codeco-project">
+        <h3>🧪 CODECO</h3>
+      </a>
+      A novel AI-driven, context-aware and greenness aware Kubernetes federated orchestration framework. See and contribute to the [Eclipse KuDECO](https://projects.eclipse.org/projects/technology.kudeco) follow-up!
+    </td>
+    <td align="center" width="33%">
+      <a href="https://git.fortiss.org/iiot_external/movek8s">
+        <h3>⚠️ Movek8s</h3>
+      </a>
+      <em>Deprecated.</em> Superseded by <a href="https://codeco-project.eu">CODECO</a>.
+    </td>
+    <td width="33%"></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://git.fortiss.org/iiot_external/experimentation">
+        <h3>🧪 Experimentation</h3>
+      </a>
+      Experimental work and prototypes related to IIoT research.
+    </td>
+    <td align="center" width="33%">
+      <a href="https://git.fortiss.org/iiot_external/movek8s">
+        <h3>⚠️ Movek8s</h3>
+      </a>
+      <em>Deprecated.</em> Superseded by <a href="https://codeco-project.eu">CODECO</a>.
+    </td>
+    <td width="33%"></td>
+  </tr>
+</table>
 
 ---
 
