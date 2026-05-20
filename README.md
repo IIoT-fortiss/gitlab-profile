@@ -14,17 +14,17 @@ An ns-3 simulation framework for **deterministic networking over WiFi**, develop
 ---
 
 ### [NDN-IIoT Demonstrator](https://git.fortiss.org/iiot_external/ndn-iiot-demonstrator)
-A demonstrator for **Named Data Networking (NDN)** applied to IIoT environments. *(Last updated November 2023)*
+A demonstrator for **Named Data Networking (NDN)** applied to IIoT environments. 
 
 ---
 
 ### [TSMatch](https://git.fortiss.org/iiot_external/tsmatch)
-*(Last updated March 2025)*
+Thing to Service Matchmaking software, based on the WoT semantic abstraction of IoT data sources (Things) and relying on NLP for semantic matchmaking.
 
 ---
 
-### [Experimentation](https://git.fortiss.org/iiot_external/experimentation)
-A repository for experimental work and prototypes related to IIoT research.
+### [CODECO](https://gitlab.eclipse.org/eclipse-research-labs/codeco-project)
+A novel Kubernetes federated orchestration framework. See also [Eclipse KuDECO](https://projects.eclipse.org/projects/technology.kudeco) and become a contributor!
 
 ---
 
